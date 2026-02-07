@@ -1,0 +1,9 @@
+{
+    "orbit_number": 1,
+    "satellites_per_orbit": 1,
+    "altitude_km": 550,
+    "inclination_degree": 53,
+    "ground_stations": [
+        {"id": 0, "name": "Station_Hanoi", "lat_deg": 21.02, "lon_deg": 105.85, "alt_m": 0}
+    ]
+}
